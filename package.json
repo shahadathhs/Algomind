@@ -22,15 +22,15 @@
     "smoke:api": "node scripts/api-social-smoke.mjs"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "commitizen": "^4.3.2",
-    "cz-git": "^1.14.0",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "commitizen": "^5.0.0",
+    "cz-git": "^1.14.1",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.1",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2007",
-    "playwright-core": "1.65.1",
+    "lint-staged": "^17.6.3",
+    "oxlint": "^1.96.0",
+    "oxlint-tsgolint": "^7.0.2009",
+    "playwright-core": "1.65.2",
     "prettier": "^3.10.1",
     "typescript": "^7.0.2"
   },
